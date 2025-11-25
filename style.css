@@ -1,0 +1,422 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background-color: #fff;
+}
+
+/* Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    border-bottom: 1px solid #eee;
+}
+
+/* Logo */
+.logo {
+    font-family: 'Brush Script MT', cursive;
+    font-size: 2rem;
+    color: #333;
+    text-transform: lowercase;
+}
+
+/* Navigation */
+.main-nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+
+
+.main-nav a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    position: relative;
+}
+
+/* Dropdown menu */
+.dropdown {
+    position: relative;
+}
+
+.dropdown-menu {
+    display: block;
+    visibility: hidden;
+    opacity: 0;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: #fff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    list-style: none;
+    padding: 10px 0;
+    min-width: 150px;
+    z-index: 10;
+    transition: all 0.3s ease;
+}
+
+.dropdown:hover .dropdown-menu {
+    visibility: visible;
+    opacity: 1;
+}
+
+.dropdown-menu li {
+    padding: 8px 20px;
+}
+
+.dropdown-menu li a {
+    color: #333;
+    font-weight: 400;
+    text-decoration: none;
+}
+
+.dropdown-menu li a:hover {
+    color: #ff6f61;
+}
+
+/* Header icons */
+.header-icons a {
+    margin-left: 20px;
+    color: #333;
+    font-size: 1.2rem;
+    transition: color 0.2s;
+}
+
+.header-icons a:hover {
+    color: #ff6f61;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .main-nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .header-icons {
+        margin-top: 10px;
+    }
+}
+/* Dropdown menu */
+.dropdown-menu {
+    display: flex;          /* use flex for easy alignment */
+    flex-direction: column; /* stack vertically */
+    visibility: hidden;
+    opacity: 0;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: #fff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    list-style: none;
+    padding: 10px 0;
+    min-width: 150px;
+    z-index: 10;
+    transition: all 0.3s ease;
+}
+/* Cake Shop Branding Styles */
+.cake-branding {
+    text-align: center;
+    margin-top: 20px; /* right below header */
+    padding: 50px 20px;
+}
+
+.cake-branding .tagline {
+    font-family: 'Brush Script MT', cursive;
+    font-size: 3rem;   /* big tagline lines */
+    font-weight: 400;
+    color: #ff6f61;
+    line-height: 1.1;
+}
+
+.cake-branding .main-title {
+    font-family: 'Brush Script MT', cursive;
+    font-size: 5rem;   /* big main title line */
+    font-weight: 700;
+    color: #333;
+    margin-top: 10px;
+}
+/* Product Categories Styles */
+.product-categories {
+    display: flex;
+    justify-content: center;   /* center horizontally */
+    gap: 50px;                 /* space between categories */
+    margin: 50px 0;
+}
+
+.product-categories .category {
+    font-family: 'Brush Script MT', cursive; /* same handwritten style */
+    font-size: 3rem;          /* large, prominent text */
+    font-weight: 700;
+    color: #333;
+    cursor: pointer;          /* indicate clickable, if needed */
+    transition: color 0.3s, transform 0.3s;
+}
+
+.product-categories .category:hover {
+    color: #ff6f61;           /* playful hover color */
+    transform: scale(1.1);    /* slight grow effect on hover */
+}
+/* Product Images Styles */
+.product-images {
+    display: flex;                 /* horizontal layout */
+    justify-content: center;       /* center images */
+    gap: 40px;                     /* space between images */
+    margin: 50px 0;
+    flex-wrap: wrap;               /* wrap on smaller screens */
+}
+
+.product-images img {
+    width: 400px;                  /* make images bigger */
+    height: auto;                  /* maintain aspect ratio */
+    border-radius: 10px;           /* optional rounded corners */
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    transition: transform 0.3s;
+}
+
+.product-images img:hover {
+    transform: scale(1.05);        /* subtle zoom effect */
+}
+.product-images {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 50px 0;
+    flex-wrap: wrap;
+}
+
+.product {
+    text-align: center;
+    max-width: 200px; /* smaller images */
+}
+
+.product img {
+    width: 100%;       /* fit within max-width */
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.product img:hover {
+    transform: scale(1.05);
+}
+
+.product h3 {
+    font-family: 'Brush Script MT', cursive;
+    font-size: 1.5rem;
+    color: #333;
+    margin: 10px 0 5px;
+}
+
+.product .price {
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: #ff6f61;
+}
+/* Product Images Section */
+.product-images {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 50px 0;
+    flex-wrap: wrap;
+}
+
+.product {
+    text-align: center;
+    max-width: 200px; /* smaller images */
+}
+
+.product img {
+    width: 100%;       /* fit within max-width */
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.product img:hover {
+    transform: scale(1.05);
+}
+
+.product h3 {
+    font-family: Arial, sans-serif; /* changed from cursive to normal */
+    font-size: 1.5rem;
+    color: #333;
+    margin: 10px 0 5px;
+}
+
+.product .price {
+    font-family: Arial, sans-serif; /* normal font */
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: #ff6f61;
+}
+/* Product Images Section */
+.product-images {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 50px 0;
+    flex-wrap: wrap;
+}
+
+.product {
+    text-align: center;
+    max-width: 200px; /* small, uniform image cards */
+}
+
+.product img {
+    width: 100%;       /* fit within max-width */
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.product img:hover {
+    transform: scale(1.05);
+}
+
+.product h3 {
+    font-family: Arial, sans-serif; /* normal font */
+    font-size: 1.5rem;
+    color: #333;
+    margin: 10px 0 5px;
+}
+
+.product .price {
+    font-family: Arial, sans-serif; /* normal font */
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: #ff6f61;
+}
+/* Product Images Section */
+.product-images {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 50px 0;
+    flex-wrap: wrap;
+}
+
+.product {
+    text-align: center;
+    max-width: 200px; /* small, uniform image cards */
+}
+
+.product img {
+    width: 100%;       /* fit within max-width */
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.product img:hover {
+    transform: scale(1.05);
+}
+
+.product h3 {
+    font-family: Arial, sans-serif; /* normal font */
+    font-size: 1.5rem;
+    color: #333;
+    margin: 10px 0 5px;
+}
+
+.product .price {
+    font-family: Arial, sans-serif; /* normal font */
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: #ff6f61;
+}
+/* Product Images Section */
+.product-images {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 50px 0;
+    flex-wrap: wrap;
+}
+
+.product {
+    text-align: center;
+    max-width: 200px; /* uniform image card size */
+}
+
+.product img {
+    width: 100%;       /* fit within max-width */
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.product img:hover {
+    transform: scale(1.05);
+}
+
+.product h3 {
+    font-family: Arial, sans-serif; /* normal font */
+    font-size: 1.5rem;
+    color: #333;
+    margin: 10px 0 5px;
+}
+
+.product .price {
+    font-family: Arial, sans-serif; /* normal font */
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: #ff6f61;
+}
+/* Footer Styles */
+.footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 30px 20px;
+    font-family: Arial, sans-serif;
+}
+
+.footer-contact p {
+    margin: 5px 0;
+    font-size: 1rem;
+}
+
+.footer-social {
+    margin: 15px 0;
+}
+
+.footer-social a {
+    color: #fff;
+    font-size: 1.5rem;
+    margin: 0 10px;
+    transition: color 0.3s;
+}
+
+.footer-social a:hover {
+    color: #ff6f61; /* playful highlight */
+}
+
+.footer-copy p {
+    margin-top: 10px;
+    font-size: 0.9rem;
+    color: #ccc;
+}
+
+
